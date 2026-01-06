@@ -1,0 +1,17 @@
+.tab-btn {
+  border: solid 1px;
+  border-color: #db1c48;
+  border-radius: 10px;
+  background-color: #ffffff;
+  padding: 4px;
+  width: 70px;
+}
+
+.tab-item-container {
+  margin-right: 25px;
+}
+
+.active-tab-btn {
+  background-color: #db1c48;
+  color: #ffffff;
+}
